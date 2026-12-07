@@ -2,7 +2,7 @@
   "name": "agenticops_control_tower",
   "package": "agenticops-control-tower",
   "version": "1.0.0",
-  "title": "مكتبة agenticops_control_tower — مكتبة agenticops_control_tower للغة APL للغة APL",
+  "title": "مكتبة agenticops_control_tower للغة APL",
   "description": "مكتبة agenticops_control_tower للغة APL. كلمات عربية للغة APL تلف حزمة agenticops_control_tower.",
   "entry": "agenticops_control_tower_funcs.py",
   "license": "PSF-2.0",
