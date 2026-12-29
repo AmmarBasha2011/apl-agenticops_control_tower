@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة agenticops_control_tower للغة APL
 
 مكتبة agenticops_control_tower للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `agenticops_control_tower`.
